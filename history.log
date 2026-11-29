@@ -1,0 +1,83 @@
+(base) ricky@worker11:/amax-70T/ricky/tmp/grh-lean/grh$ lake build
+⚠ [9046/9542] Replayed Lib.Speed
+warning: src/Lib/Speed.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [9057/9542] Replayed Lib.General.NumberTheory.EmbeddingsAndDifferent
+info: src/Lib/General/NumberTheory/EmbeddingsAndDifferent.lean:249:8: Try these:
+  [apply] [grind .] for pattern: [@star (RingHom #3 `[ℂ] _ `[Complex.instSemiring.toNonAssocSemiring]) _ #0]
+  [apply] [grind
+    =>] for pattern: [IsTotallyComplex #3 #2, @star (RingHom _ `[ℂ] _ `[Complex.instSemiring.toNonAssocSemiring]) _ #0]
+ℹ [9134/9542] Replayed Lib.GLn.SchurModule.WeylKernel
+info: src/Lib/GLn/SchurModule/WeylKernel.lean:283:2: Try these:
+  [apply] [grind
+    =] for pattern: [@DFunLike.coe (Finsupp (Prod #5 `[ℕ]) `[ℕ] `[Nat.instMulZeroClass.toZero]) (Prod _ `[ℕ]) _ _ (@diagramWeight _ #4 #2 #3) (@Prod.mk _ `[ℕ] #1 #0)]
+  [apply] [grind
+    =_] for pattern: [@HAdd.hAdd `[ℕ] `[ℕ] `[ℕ] `[instHAdd] _ (@DFunLike.coe (Finsupp (Prod #5 `[ℕ]) `[ℕ] `[Nat.instMulZeroClass.toZero]) (Prod _ `[ℕ]) _ _ (@diagramWeight _ #4 #2 #3) (@Prod.mk _ `[ℕ] #1 (#0 + 1)))]
+ℹ [9239/9542] Replayed Lib.CM.ConjugateCurve
+info: src/Lib/CM/ConjugateCurve.lean:338:8: Try these:
+  [apply] [grind
+    =] for pattern: [@DFunLike.coe (AlgEquiv (@Subtype `[ℂ] _) `[ℂ] `[ℂ] _ `[Complex.instSemiring] `[Complex.instSemiring] _ _) `[ℂ] `[fun
+      x ↦
+    ℂ] _ #1 #2]
+  [apply] [grind
+    =>] for pattern: [@Membership.mem `[ℂ] `[Subring ℂ] `[SetLike.instMembership] (quadInt #3) #2, @DFunLike.coe (AlgEquiv (@Subtype `[ℂ] _) `[ℂ] `[ℂ] _ `[Complex.instSemiring] `[Complex.instSemiring] _ _) `[ℂ] `[fun
+      x ↦
+    ℂ] _ #1 #2]
+ℹ [9281/9542] Replayed Lib.LocalGL.Iwahori.QuadraticRelation
+info: src/Lib/LocalGL/Iwahori/QuadraticRelation.lean:56:2: Try this:
+  [apply] [grind
+    =] for pattern: [@Membership.mem (Units _ _) (Subgroup (Units _ _) _) _ (@blockParahoric #5 #4 #3 #2 #1) #0]
+⚠ [9292/9542] Replayed Lib.DiscreteSeries.Bruhat.QuadricBlocks
+warning: src/Lib/DiscreteSeries/Bruhat/QuadricBlocks.lean: imports `Mathlib.Probability.Kernel.Composition.MeasureCompProd` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9293/9542] Replayed Lib.DiscreteSeries.Bruhat.FourierKernels
+warning: src/Lib/DiscreteSeries/Bruhat/FourierKernels.lean: imports `Mathlib.Probability.Kernel.Composition.IntegralCompProd` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9385/9542] Replayed Lib.DiscreteSeries.Bruhat.SphereFibres
+warning: src/Lib/DiscreteSeries/Bruhat/SphereFibres.lean: imports `Mathlib.Probability.Kernel.WithDensity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9387/9542] Replayed Lib.SiegelWeil.NeighbourLattices
+warning: src/Lib/SiegelWeil/NeighbourLattices.lean: imports `Mathlib.LinearAlgebra.Projectivization.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9472/9542] Replayed Lib.General.LinearAlgebra.BlockEmbeddings
+warning: src/Lib/General/LinearAlgebra/BlockEmbeddings.lean: imports `Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9512/9542] Replayed Lib.SiegelWeil.UnramifiedSeries.VacuumCoefficients
+warning: src/Lib/SiegelWeil/UnramifiedSeries/VacuumCoefficients.lean: imports `Mathlib.LinearAlgebra.Projectivization.Cardinality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9514/9542] Replayed Lib.SiegelWeil.UnramifiedSeries.RallisSeries
+warning: src/Lib/SiegelWeil/UnramifiedSeries/RallisSeries.lean: imports `Mathlib.LinearAlgebra.Projectivization.Cardinality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9608/9852] Replayed Statements
+warning: src/Statements.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9812/9852] Replayed New.OneLift.ComparisonOperator.ProductsSpan
+warning: src/New/OneLift/ComparisonOperator/ProductsSpan.lean:99:44: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (9852 jobs).
+(base) ricky@worker11:/amax-70T/ricky/tmp/grh-lean/grh$ lake env lean scripts/PrintAxioms.lean    
+'riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'riemannZeta_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_ne_zero_of_half_lt_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LFunction_eq_zero_re_of_isPrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+(base) ricky@worker11:/amax-70T/ricky/tmp/grh-lean/grh$ lake env leanchecker Main
+
+(base) ricky@worker11:/amax-70T/ricky/tmp/grh-lean/grh$ 
+(base) ricky@worker11:/amax-70T/ricky/tmp/grh-lean/grh$ lake env leanexport Main -- riemannHypothesis riemannZeta_eq_zero_re \
+>   LFunction_ne_zero_of_half_lt_re LFunction_eq_zero_re \
+>   LFunction_eq_zero_re_of_isPrimitive > grh-export.ndjson
+(base) ricky@worker11:/amax-70T/ricky/tmp/grh-lean/grh$ con-leche --verified --jobs=8 grh-export.ndjson 
+con-leche: accepted 216567 declarations (--verified)
+(base) ricky@worker11:/amax-70T/ricky/tmp/grh-lean/grh$ con-leche --verified  grh-export.ndjson 
+con-leche: accepted 216567 declarations (--verified)
+(base) ricky@worker11:/amax-70T/ricky/tmp/grh-lean/grh$ cd src/
+(base) ricky@worker11:/amax-70T/ricky/tmp/grh-lean/grh/src$ cat Statements.lean 
+import Mathlib
+
+def RiemannZetaZerosOnLine : Prop :=
+  ∀ s : ℂ, riemannZeta s = 0 → (¬∃ n : ℕ, s = -2 * ((n : ℂ) + 1)) → s ≠ 1 → s.re = 1 / 2
+
+def DirichletLNonvanishingRightOfHalf : Prop :=
+  ∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ),
+    1 / 2 < s.re → (χ ≠ 1 ∨ s ≠ 1) → DirichletCharacter.LFunction χ s ≠ 0
+
+def DirichletLZerosOnLine : Prop :=
+  ∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ),
+    0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2
+
+def PrimitiveDirichletLZerosOnLine : Prop :=
+  ∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N), χ.IsPrimitive →
+    ∀ s : ℂ, 0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2
